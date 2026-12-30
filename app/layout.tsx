@@ -8,8 +8,8 @@ const inter = Inter({
 });
 
 export const metadata: Metadata = {
-  title: "STREAMLINE — Dashboard",
-  description: "Monitor business performance, revenue, and quarterly analytics.",
+  title: "STREAMLINE",
+  //description: "Monitor business performance, revenue, and quarterly analytics.",
 };
 
 export default function RootLayout({
