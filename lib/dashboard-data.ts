@@ -207,4 +207,5 @@ export const PROJECTS_DATA: ProjectRow[] = [
     budget: "$5,400",
     progress: 100,
   },
+  
 ];

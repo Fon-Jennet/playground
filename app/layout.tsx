@@ -19,7 +19,7 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="en" className={inter.variable}>
-      <body className="min-h-screen bg-[#e9edf3] font-sans text-slate-900 antialiased">
+      <body className="flex min-h-dvh w-full flex-col overflow-x-hidden bg-[#e9edf3] font-sans text-slate-900 antialiased">
         {children}
       </body>
     </html>

@@ -6,9 +6,9 @@ import { Search } from "lucide-react";
 import { useState } from "react";
 
 const NAV_ITEMS = [
-  { href: "/", label: "Dashboard" },
-  { href: "/analytics", label: "Analytics" },
-  { href: "/projects", label: "Projects" },
+  { href: "/dashboard", label: "Dashboard" },
+  { href: "/dashboard/analytics", label: "Analytics" },
+  { href: "/dashboard/projects", label: "Projects" },
 ];
 
 export function TopNav() {
@@ -38,8 +38,8 @@ export function TopNav() {
       <nav aria-label="Primary" className="flex items-center gap-1 sm:gap-3">
         {NAV_ITEMS.map((item) => {
           const isActive =
-            item.href === "/"
-              ? pathname === "/"
+            item.href === "/dashboard"
+              ? pathname === "/dashboard"
               : pathname.startsWith(item.href);
 
           return (
